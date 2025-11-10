@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:background="@android:color/white"
+    android:elevation="1dp"
+    android:layout_marginBottom="8dp">
+
+    <!-- Class name -->
+    <TextView
+        android:id="@+id/classNameText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Sample Class"
+        android:textSize="18sp"
+        android:textColor="@android:color/black" />
+
+    <!-- Unjoin icon -->
+    <ImageButton
+        android:id="@+id/unjoinButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@android:drawable/ic_delete"
+        android:contentDescription="Unjoin class"
+        android:tint="@android:color/holo_red_dark" />
+</LinearLayout>

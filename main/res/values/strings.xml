@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">ClassTrek</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="logged_out_message">Logged out</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_description">Adjust notification preferences for your lecturer account.</string>
+    <string name="settings_notifications_label">Enable push notifications</string>
+    <string name="settings_notifications_on">Notifications enabled</string>
+    <string name="settings_notifications_off">Notifications disabled</string>
+    <string name="settings_email_label">Email me class updates</string>
+    <string name="settings_email_on">Email updates enabled</string>
+    <string name="settings_email_off">Email updates disabled</string>
+    <string name="timetable_slot_filled">Added %1$s on %2$s at %3$s</string>
+    <string name="timetable_cleared">Timetable cleared</string>
+    <string name="drag_hint">Long-press and drag a class into the timetable</string>
+    <string name="error_loading_classes">Unable to load your classes</string>
+    <string name="no_classes_available">Create classes to drag them into the timetable.</string>
+    <string name="timetable_day_header">Day</string>
+    <string-array name="timetable_days">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+    </string-array>
+        <string name="lecturer_timetable_label">Your Timetable</string>
+        <string name="lecturer_clear_button">Clear</string>
+        <string name="lecturer_widget_instructions">Drag classes into your timetable</string>
+    <string-array name="reminder_times">
+        <item>15 minutes before</item>
+        <item>30 minutes before</item>
+        <item>1 hour before</item>
+        <item>2 hours before</item>
+        <item>3 hours before</item>
+    </string-array>
+    <string-array name="reminder_times_extended">
+        <item>15 minutes before</item>
+        <item>30 minutes before</item>
+        <item>1 hour before</item>
+        <item>2 hours before</item>
+        <item>3 hours before</item>
+        <item>6 hours before</item>
+        <item>12 hours before</item>
+    </string-array>
+
+
+</resources>

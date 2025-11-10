@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="class_widget_padding">16dp</dimen>
+    <dimen name="class_widget_margin">12dp</dimen>
+    <dimen name="timetable_cell_width">120dp</dimen>
+    <dimen name="timetable_cell_height">48dp</dimen>
+    <dimen name="timetable_day_label_width">96dp</dimen>
+</resources>
